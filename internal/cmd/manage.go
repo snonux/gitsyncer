@@ -5,8 +5,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/snonux/gitsyncer/internal/cli"
-	"github.com/snonux/gitsyncer/internal/state"
+	"git.buetow.org/gitsyncer/internal/cli"
+	"git.buetow.org/gitsyncer/internal/state"
 	"github.com/spf13/cobra"
 )
 

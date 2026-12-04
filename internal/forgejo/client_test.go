@@ -13,7 +13,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/snonux/gitsyncer/internal/forge"
+	"git.buetow.org/gitsyncer/internal/forge"
 )
 
 func TestNewForgejoClient_LoadsProtectedToken(t *testing.T) {

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/snonux/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/config"
 )
 
 // sortedRemoteNames returns the keys of a remote-keyed map in sorted

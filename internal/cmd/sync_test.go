@@ -3,7 +3,7 @@ package cmd
 import (
 	"testing"
 
-	"github.com/snonux/gitsyncer/internal/cli"
+	"git.buetow.org/gitsyncer/internal/cli"
 )
 
 func TestShouldRunPostSyncReleases(t *testing.T) {

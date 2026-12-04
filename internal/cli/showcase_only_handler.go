@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/snonux/gitsyncer/internal/config"
-	"github.com/snonux/gitsyncer/internal/github"
-	"github.com/snonux/gitsyncer/internal/showcase"
-	"github.com/snonux/gitsyncer/internal/sync"
+	"git.buetow.org/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/github"
+	"git.buetow.org/gitsyncer/internal/showcase"
+	"git.buetow.org/gitsyncer/internal/sync"
 )
 
 // HandleShowcaseOnly handles showcase generation without syncing

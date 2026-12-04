@@ -8,7 +8,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/snonux/gitsyncer/internal/version"
+	"git.buetow.org/gitsyncer/internal/version"
 )
 
 // GitInspector reads git state from a local working clone: version tags,

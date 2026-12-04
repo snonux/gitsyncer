@@ -13,7 +13,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/snonux/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/config"
 )
 
 // captureStdout runs fn while redirecting os.Stdout, returning the captured

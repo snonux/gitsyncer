@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/snonux/gitsyncer/internal/cli"
-	"github.com/snonux/gitsyncer/internal/config"
-	"github.com/snonux/gitsyncer/internal/forgejo"
-	"github.com/snonux/gitsyncer/internal/github"
+	"git.buetow.org/gitsyncer/internal/cli"
+	"git.buetow.org/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/forgejo"
+	"git.buetow.org/gitsyncer/internal/github"
 	"github.com/spf13/cobra"
 )
 

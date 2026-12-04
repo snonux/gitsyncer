@@ -1,10 +1,10 @@
 package cli
 
 import (
-	"github.com/snonux/gitsyncer/internal/config"
-	"github.com/snonux/gitsyncer/internal/forge"
-	"github.com/snonux/gitsyncer/internal/forgejo"
-	"github.com/snonux/gitsyncer/internal/github"
+	"git.buetow.org/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/forge"
+	"git.buetow.org/gitsyncer/internal/forgejo"
+	"git.buetow.org/gitsyncer/internal/github"
 )
 
 // ForgeClientResolver is the single composition-root construction point for

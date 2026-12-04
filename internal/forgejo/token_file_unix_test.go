@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/snonux/gitsyncer/internal/forge"
+	"git.buetow.org/gitsyncer/internal/forge"
 )
 
 func TestNewForgejoClient_FIFOHasNoTokenAndDoesNotBlock(t *testing.T) {

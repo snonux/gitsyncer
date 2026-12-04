@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/snonux/gitsyncer/internal/state"
+	"git.buetow.org/gitsyncer/internal/state"
 )
 
 func TestEvaluateSyncPolicy_SkipsRepoSyncedWithinDay(t *testing.T) {

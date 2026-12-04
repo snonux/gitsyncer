@@ -3,8 +3,8 @@ package release
 import (
 	"testing"
 
-	"github.com/snonux/gitsyncer/internal/config"
-	"github.com/snonux/gitsyncer/internal/forge"
+	"git.buetow.org/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/forge"
 )
 
 func TestBuildReleaseTargets_IncludesForgejo(t *testing.T) {

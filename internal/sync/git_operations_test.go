@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/snonux/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/config"
 )
 
 func TestAddRemote_ForgejoUsesOwnerAndSSHURL(t *testing.T) {

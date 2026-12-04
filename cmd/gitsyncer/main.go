@@ -1,7 +1,7 @@
 package main
 
 import (
-	"github.com/snonux/gitsyncer/internal/cmd"
+	"git.buetow.org/gitsyncer/internal/cmd"
 )
 
 func main() {

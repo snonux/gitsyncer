@@ -3,7 +3,7 @@ package cmd
 import (
 	"os"
 
-	"github.com/snonux/gitsyncer/internal/cli"
+	"git.buetow.org/gitsyncer/internal/cli"
 	"github.com/spf13/cobra"
 )
 

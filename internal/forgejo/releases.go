@@ -8,8 +8,8 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/snonux/gitsyncer/internal/forge"
-	"github.com/snonux/gitsyncer/internal/httpclient"
+	"git.buetow.org/gitsyncer/internal/forge"
+	"git.buetow.org/gitsyncer/internal/httpclient"
 )
 
 // Compile-time guarantees that the Forgejo client satisfies the forge

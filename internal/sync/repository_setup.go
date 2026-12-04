@@ -6,7 +6,7 @@ import (
 	"os/exec"
 	"strings"
 
-	"github.com/snonux/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/config"
 )
 
 // setupRepository ensures the repository exists and all remotes are configured

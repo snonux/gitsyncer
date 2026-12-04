@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/snonux/gitsyncer/internal/forge"
-	"github.com/snonux/gitsyncer/internal/httpclient"
+	"git.buetow.org/gitsyncer/internal/forge"
+	"git.buetow.org/gitsyncer/internal/httpclient"
 )
 
 // Repository represents a Forgejo repository.

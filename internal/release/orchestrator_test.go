@@ -4,8 +4,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/snonux/gitsyncer/internal/config"
-	"github.com/snonux/gitsyncer/internal/forge"
+	"git.buetow.org/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/forge"
 )
 
 // alwaysConfirm and neverConfirm are ConfirmFunc test doubles standing in

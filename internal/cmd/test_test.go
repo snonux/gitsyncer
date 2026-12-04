@@ -3,7 +3,7 @@ package cmd
 import (
 	"testing"
 
-	"github.com/snonux/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/config"
 )
 
 func isolateFromRealTokenFiles(t *testing.T) {

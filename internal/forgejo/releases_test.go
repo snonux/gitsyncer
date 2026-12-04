@@ -7,7 +7,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/snonux/gitsyncer/internal/forge"
+	"git.buetow.org/gitsyncer/internal/forge"
 )
 
 // TestCreateRelease_RefusesWhenTagMissing guards against Forgejo creating a

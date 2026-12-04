@@ -119,9 +119,9 @@ go build -o gitsyncer ./cmd/gitsyncer
 
 # Build with version info
 go build -ldflags "\
-  -X github.com/snonux/gitsyncer/internal/version.Version=0.1.0 \
-  -X github.com/snonux/gitsyncer/internal/version.GitCommit=$(git rev-parse --short HEAD) \
-  -X github.com/snonux/gitsyncer/internal/version.BuildDate=$(date -u +%Y-%m-%d)" \
+  -X git.buetow.org/gitsyncer/internal/version.Version=0.1.0 \
+  -X git.buetow.org/gitsyncer/internal/version.GitCommit=$(git rev-parse --short HEAD) \
+  -X git.buetow.org/gitsyncer/internal/version.BuildDate=$(date -u +%Y-%m-%d)" \
   -o gitsyncer ./cmd/gitsyncer
 
 # Cross-compile for Linux
@@ -170,7 +170,7 @@ package sync
 
 import (
     "testing"
-    "github.com/snonux/gitsyncer/internal/config"
+    "git.buetow.org/gitsyncer/internal/config"
 )
 
 func TestNew(t *testing.T) {

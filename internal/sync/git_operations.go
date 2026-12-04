@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/snonux/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/config"
 )
 
 // sshBackupRepoPushRetries and sshBackupRepoPushBackoff govern how a push is

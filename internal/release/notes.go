@@ -5,7 +5,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/snonux/gitsyncer/internal/aitool"
+	"git.buetow.org/gitsyncer/internal/aitool"
 )
 
 // featCommitRE and fixCommitRE recognize Conventional Commit subjects for

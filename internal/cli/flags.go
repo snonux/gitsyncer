@@ -1,6 +1,6 @@
 package cli
 
-import "github.com/snonux/gitsyncer/internal/state"
+import "git.buetow.org/gitsyncer/internal/state"
 
 // Flags holds all command-line flag values
 type Flags struct {

@@ -9,8 +9,8 @@ import (
 	"strings"
 	stdsync "sync"
 
-	"github.com/snonux/gitsyncer/internal/config"
-	"github.com/snonux/gitsyncer/internal/forge"
+	"git.buetow.org/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/forge"
 )
 
 type backupSessionState struct {

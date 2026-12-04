@@ -6,8 +6,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/snonux/gitsyncer/internal/config"
-	"github.com/snonux/gitsyncer/internal/sync/deletescript"
+	"git.buetow.org/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/sync/deletescript"
 )
 
 // BranchInfo holds information about a branch

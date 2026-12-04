@@ -16,7 +16,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/snonux/gitsyncer/internal/state"
+	"git.buetow.org/gitsyncer/internal/state"
 )
 
 const (

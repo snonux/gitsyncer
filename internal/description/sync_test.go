@@ -4,9 +4,9 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/snonux/gitsyncer/internal/config"
-	"github.com/snonux/gitsyncer/internal/forge"
-	syncpkg "github.com/snonux/gitsyncer/internal/sync"
+	"git.buetow.org/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/forge"
+	syncpkg "git.buetow.org/gitsyncer/internal/sync"
 )
 
 // fakeForgeClientResolver stands in for internal/cli's ForgeClientResolver.

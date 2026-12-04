@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/snonux/gitsyncer/internal/version"
+	"git.buetow.org/gitsyncer/internal/version"
 )
 
 const unreleasedScorePenalty = 0.75

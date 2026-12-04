@@ -12,9 +12,9 @@ package cli
 import (
 	"fmt"
 
-	"github.com/snonux/gitsyncer/internal/config"
-	"github.com/snonux/gitsyncer/internal/localrepos"
-	"github.com/snonux/gitsyncer/internal/release"
+	"git.buetow.org/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/localrepos"
+	"git.buetow.org/gitsyncer/internal/release"
 )
 
 // HandleCheckReleases checks for version tags without releases and creates them with confirmation

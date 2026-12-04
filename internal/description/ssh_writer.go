@@ -6,7 +6,7 @@ import (
 	"path"
 	"strings"
 
-	"github.com/snonux/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/config"
 )
 
 // SSHBackupDescriptionWriter writes the canonical description to a bare

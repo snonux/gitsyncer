@@ -3,7 +3,7 @@ package description
 import (
 	"fmt"
 
-	"github.com/snonux/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/config"
 )
 
 // ForgejoDescriptionClient is the narrow capability ForgejoBackupDescriptionWriter

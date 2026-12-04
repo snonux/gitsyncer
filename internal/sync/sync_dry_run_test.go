@@ -10,7 +10,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/snonux/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/config"
 )
 
 func TestSyncRepository_DryRunDoesNotCreateNonexistentWorkDir(t *testing.T) {

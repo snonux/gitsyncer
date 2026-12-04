@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/snonux/gitsyncer/internal/config"
-	"github.com/snonux/gitsyncer/internal/showcase"
+	"git.buetow.org/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/showcase"
 )
 
 // HandleShowcase handles the showcase generation after syncing

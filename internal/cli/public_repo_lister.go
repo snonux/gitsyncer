@@ -1,9 +1,9 @@
 package cli
 
 import (
-	"github.com/snonux/gitsyncer/internal/config"
-	"github.com/snonux/gitsyncer/internal/forge"
-	"github.com/snonux/gitsyncer/internal/github"
+	"git.buetow.org/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/forge"
+	"git.buetow.org/gitsyncer/internal/github"
 )
 
 // githubPublicRepoLister adapts *github.Client's ListPublicRepos (which

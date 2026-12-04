@@ -11,9 +11,9 @@ package cli
 // t01 established for forge.PublicRepoEnsurer (SetForgejoBackupClientFactory)
 // and task u01 established for ForgeClientResolver.
 import (
-	"github.com/snonux/gitsyncer/internal/config"
-	"github.com/snonux/gitsyncer/internal/description"
-	"github.com/snonux/gitsyncer/internal/forgejo"
+	"git.buetow.org/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/description"
+	"git.buetow.org/gitsyncer/internal/forgejo"
 )
 
 // backupDescriptionWriters is the ordered list of backup mechanisms

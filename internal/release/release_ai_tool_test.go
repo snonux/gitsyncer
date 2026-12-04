@@ -5,7 +5,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/snonux/gitsyncer/internal/aitool"
+	"git.buetow.org/gitsyncer/internal/aitool"
 )
 
 func TestAvailableReleaseNotesTools_DefaultChainWithFallback(t *testing.T) {

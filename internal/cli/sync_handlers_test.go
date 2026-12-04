@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/snonux/gitsyncer/internal/config"
-	"github.com/snonux/gitsyncer/internal/state"
+	"git.buetow.org/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/state"
 )
 
 func TestShouldEnableBackupSync_FullSyncImplicitlyEnablesBackup(t *testing.T) {

@@ -10,9 +10,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/snonux/gitsyncer/internal/aitool"
-	"github.com/snonux/gitsyncer/internal/config"
-	"github.com/snonux/gitsyncer/internal/localrepos"
+	"git.buetow.org/gitsyncer/internal/aitool"
+	"git.buetow.org/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/localrepos"
 )
 
 // Generator handles showcase generation for repositories. It orchestrates

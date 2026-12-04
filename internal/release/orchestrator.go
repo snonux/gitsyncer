@@ -16,9 +16,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/snonux/gitsyncer/internal/config"
-	"github.com/snonux/gitsyncer/internal/forge"
-	"github.com/snonux/gitsyncer/internal/version"
+	"git.buetow.org/gitsyncer/internal/config"
+	"git.buetow.org/gitsyncer/internal/forge"
+	"git.buetow.org/gitsyncer/internal/version"
 )
 
 // Options carries the subset of internal/cli's Flags that release

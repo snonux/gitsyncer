@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/snonux/gitsyncer/internal/forge"
+	"git.buetow.org/gitsyncer/internal/forge"
 )
 
 func TestValidate_ShowcaseStatsBranchesRejectsEmptyBranch(t *testing.T) {
