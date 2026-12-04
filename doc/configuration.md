@@ -168,6 +168,19 @@ Example:
 }
 ```
 
+#### showcase_link_base (optional)
+Base URL of the project links in the showcase: each project links to
+`<showcase_link_base>/<repo>`. Use it for a forge-neutral redirector, so the
+generated page does not name the forge that hosts the repositories. Without
+it, projects link to `https://github.com/<github org>/<repo>`.
+
+Example:
+```json
+{
+  "showcase_link_base": "https://git.buetow.org"
+}
+```
+
 #### showcase_output_dir (optional)
 Directory where showcase files are written (`showcase.gmi.tpl`, `showcase-rank-history.svg`, and extracted images).
 

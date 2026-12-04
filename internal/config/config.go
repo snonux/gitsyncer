@@ -10,7 +10,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/snonux/gitsyncer/internal/forge"
+	"git.buetow.org/gitsyncer/internal/forge"
 )
 
 var forgejoOwnerPattern = regexp.MustCompile(`^[A-Za-z0-9][A-Za-z0-9_.-]*$`)
@@ -68,6 +68,7 @@ type Config struct {
 	ExcludeFromShowcase   []string            `json:"exclude_from_showcase,omitempty"`   // Repository names to exclude from showcase
 	ShowcaseStatsBranches map[string]string   `json:"showcase_stats_branches,omitempty"` // Repository names mapped to the branch used for showcase stats/code snippets
 	ShowcaseOutputDir     string              `json:"showcase_output_dir,omitempty"`     // Directory where showcase files and assets are written
+	ShowcaseLinkBase      string              `json:"showcase_link_base,omitempty"`      // Base URL of showcase project links (<base>/<repo>), e.g. a forge-neutral redirector; default https://github.com/<org>
 	ShowcaseCgitHost      string              `json:"showcase_cgit_host,omitempty"`      // Deprecated: accepted for configuration compatibility but ignored
 	// SkipReleases maps a repository name to a list of tag names for which
 	// releases should NOT be created on any platform (GitHub/Forgejo).

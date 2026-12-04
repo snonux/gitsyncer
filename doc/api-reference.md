@@ -135,6 +135,7 @@ type Config struct {
     RepositoryBranches    map[string][]string `json:"repository_branches"`      // Per-repo branch overrides
     ExcludeBranches       []string            `json:"exclude_branches"`          // Regex patterns for branch exclusion
     ShowcaseOutputDir     string              `json:"showcase_output_dir"`       // Showcase output directory
+    ShowcaseLinkBase      string              `json:"showcase_link_base"`        // Base URL of showcase project links (default https://github.com/<org>)
     ShowcaseCgitHost      string              `json:"showcase_cgit_host"`        // Deprecated compatibility key; ignored
     ShowcaseStatsBranches map[string]string   `json:"showcase_stats_branches"`   // Per-repo branch overrides for showcase stats/code snippets
 }
