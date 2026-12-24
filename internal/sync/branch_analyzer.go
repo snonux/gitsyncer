@@ -17,7 +17,7 @@ type BranchInfo struct {
 	Remote            string
 	IsAbandoned       bool
 	AbandonReason     string
-	RemotesWithBranch []string // List of remotes that have this branch
+	RemotesWithBranch []string // Active remotes with this branch, except pushOnly mirrors; cleanup deletes it from each
 }
 
 // AbandonedBranchReport holds the analysis results
@@ -153,7 +153,13 @@ func (s *Syncer) findMainBranch(branches []string) string {
 	return ""
 }
 
-// getBranchInfo gets information about a specific branch
+// getBranchInfo gets information about a specific branch.
+//
+// pushOnly mirrors are skipped entirely. RemotesWithBranch becomes the list of
+// remotes the generated cleanup deletes the branch from, and gitsyncer must
+// never delete anything on a mirror. A mirror is also never fetched, so its
+// possibly outdated remote-tracking refs must not influence LastCommit. Active
+// backup locations stay included, so cleanup still covers them.
 func (s *Syncer) getBranchInfo(branch string) (*BranchInfo, error) {
 	info := &BranchInfo{
 		Name:              branch,
@@ -168,7 +174,7 @@ func (s *Syncer) getBranchInfo(branch string) (*BranchInfo, error) {
 	for i := range orgs {
 		org := &orgs[i]
 
-		if !s.organizationActive(org) {
+		if org.PushOnly || !s.organizationActive(org) {
 			continue
 		}
 

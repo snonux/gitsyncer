@@ -31,7 +31,9 @@ type deleteScriptTemplateData struct {
 
 // BranchInfo holds the subset of branch metadata needed to emit the delete
 // commands for a single branch: its name, when it was last touched, and
-// which remotes still carry it.
+// which remotes to delete it from. Every listed remote gets a delete command,
+// so the caller must leave out remotes that have to keep the branch, such as
+// pushOnly mirrors.
 type BranchInfo struct {
 	Name              string
 	LastCommit        time.Time

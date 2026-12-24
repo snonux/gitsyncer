@@ -255,6 +255,60 @@ func TestGenerateDeleteScript_WritesRegularAndIgnoredBlocks(t *testing.T) {
 	}
 }
 
+// TestGenerateDeleteScript_OmitsPushOnlyMirror covers the README promise that
+// branches are never deleted on a pushOnly mirror. Every remote tracks the
+// abandoned branches, which is the state our own pushes leave behind. The
+// source and the active backup must keep their delete commands, so that the
+// exclusion stays limited to the mirror. The generated text is only read,
+// never executed.
+func TestGenerateDeleteScript_OmitsPushOnlyMirror(t *testing.T) {
+	repoPath := t.TempDir()
+	initBranchAnalyzerTestRepo(t, repoPath)
+	for _, branch := range []string{"old-feature", "old-leftover"} {
+		commitOnBranch(t, repoPath, branch, time.Now().AddDate(-1, 0, 0))
+	}
+	for _, remote := range []string{"origin", "mirror", "backup"} {
+		for _, branch := range []string{"main", "old-feature", "old-leftover"} {
+			runGit(t, repoPath, "update-ref", "refs/remotes/"+remote+"/"+branch, branch)
+		}
+	}
+	// A newer leftover on the never-fetched mirror must not hide the branch.
+	runGit(t, repoPath, "update-ref", "refs/remotes/mirror/old-leftover", "main")
+
+	syncer := New(&config.Config{Organizations: []config.Organization{
+		{Host: "git@origin"},
+		{Host: "git@mirror", PushOnly: true},
+		{Host: "git@backup", BackupLocation: true},
+	}}, filepath.Dir(repoPath))
+	syncer.SetBackupEnabled(true)
+	syncer.repoName = filepath.Base(repoPath)
+	report, err := syncer.analyzeAbandonedBranches()
+	if err != nil {
+		t.Fatalf("analyzeAbandonedBranches() error = %v", err)
+	}
+	syncer.abandonedReports[syncer.repoName] = report
+	scriptPath, err := syncer.GenerateDeleteScript()
+	if err != nil {
+		t.Fatalf("GenerateDeleteScript() error = %v", err)
+	}
+	script, err := os.ReadFile(scriptPath)
+	if err != nil {
+		t.Fatalf("read generated script: %v", err)
+	}
+
+	generated := string(script) + syncer.GenerateDeleteCommands(report, syncer.repoName)
+	for _, line := range strings.Split(generated, "\n") {
+		if strings.Contains(line, "git push mirror") {
+			t.Errorf("generated cleanup deletes from the pushOnly mirror: %s", strings.TrimSpace(line))
+		}
+	}
+	for _, want := range []string{`origin --delete "old-feature"`, `backup --delete "old-feature"`, `origin --delete "old-leftover"`} {
+		if !strings.Contains(generated, "git push "+want) {
+			t.Errorf("generated cleanup is missing: git push %s", want)
+		}
+	}
+}
+
 func TestGenerateDeleteScript_ReturnsErrorWhenWorkDirIsFile(t *testing.T) {
 	tempDir := t.TempDir()
 	workDirFile := filepath.Join(tempDir, "work-dir-file")
